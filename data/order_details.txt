@@ -1,0 +1,14 @@
+b965b33b,a93af57f-a270-4818-bdb8-455489971104,C001,Vanilla Dream,1500.0,,,
+bac30ea1,8d32dfcd-e469-490e-8b9a-f36dd90447d4,C002,Signature Custom,2008.0,1.0,Vanilla,Sprinkles,1
+70f364ac,8d32dfcd-e469-490e-8b9a-f36dd90447d4,C002,Signature Custom,2008.0,1.0,Vanilla,Sprinkles,1
+6101bf4d,043a183e-3e34-48e3-abe5-511577bd0fd8,C001,Vanilla Dream,1500.0,,,,3
+1246f251,0c653fbb-c00c-4eb3-97e4-a571e0afb856,06edb,Wedding Cake,4500.0,,,,2
+f92aeeb7,f1bd8560-9319-475e-9e72-82a81c537d5e,B002,Choco Chip Cookie,120.0,,,,3
+751dc385,74db83ee-8edd-4d52-9a63-b4936279b7b1,C001,Vanilla Dream,1500.0,,,,1
+897b26df,2e3c8035-06e8-456b-84b8-bc18bedb0b49,06edb,Wedding Cake,4500.0,,,,5
+1fc96a40,6863a839-7443-4707-93df-230ec094a807,C001,Vanilla Dream,1500.0,,,,1
+e4d6db58,3f8c00d0-e5c3-4719-b81b-ddec18213a9c,C002,Signature Custom,2008.0,1.0,Vanilla,Sprinkles,1
+e30c0379,58157264-7c99-4623-b952-b8597634b90f,C001,Vanilla Dream,1500.0,,,,2
+d9d7467c,b36c01f1-e755-4856-b8ca-56be19e80683,C002,Signature Custom,2800.0,1.0,Vanilla,Sprinkles,1
+eedd1c37,6d502f8c-defd-4513-be54-0bbcfb5edbce,13f3f,Doughnut,120.0,,,,1
+950b3767,3745354a-057e-45e4-a2f9-a5831ee80545,13f3f,Doughnut,120.0,,,,3

@@ -1,0 +1,2 @@
+gayan1,1234,gs449031@gmail.com,CUSTOMER
+admin,admin123,admin@bakery.com,ADMIN

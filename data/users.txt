@@ -1,0 +1,4 @@
+admin,admin123,admin@bakery.com,ADMIN
+user,user123,user@example.com,CUSTOMER
+gayan,1234,gs449031@gmail.com,CUSTOMER
+gayan,123456,gs449031@gmail.com,CUSTOMER

@@ -1,0 +1,19 @@
+CAKE,C001,Vanilla Dream,1500.0,Vanilla,/images/vanilla_dream.png,,8
+CUSTOM_CAKE,C002,Signature Custom,2000.0,Chocolate,,,1.0,/images/signature_custom.png,,9
+STANDARD,B001,French Baguette,450.0,Bread,/images/french_baguette.png,,10
+STANDARD,B002,Choco Chip Cookie,120.0,Cookie,/images/choco_chip_cookie.png,,13
+CAKE,06edb,Wedding Cake,4500.0,Venila,https://tse4.mm.bing.net/th/id/OIP.2ZzI5jMs9QOG-G1O5ZkBkQHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3,,15
+STANDARD,8f6a5,Choco  Cookie,150.0,Venila/cookie,https://tse4.mm.bing.net/th/id/OIP.OXSK36_cMEn_zXwehHAmjgHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3,,20
+CAKE,fadce,CupCake,100.0,Cupcake,https://natashaskitchen.com/wp-content/uploads/2020/05/Vanilla-Cupcakes-3-728x1092.jpg,,35
+CAKE,3ecfa,Vanilla Dream,120.0,Cupcake,https://www.recipetineats.com/wp-content/uploads/2020/09/Vanilla-Cupcakes-with-Vanilla-Swiss-Meringue-2.jpg,,10
+CAKE,13f3f,Doughnut,120.0,Birthday Cake,https://th.bing.com/th/id/OIP.snwQIZQuv7ItZjmR6j59pwHaLH?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3,,10
+CAKE,CC001,Strawberry Delight Cupcake,150.0,Cupcake,https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80,,20
+CAKE,CC002,Chocolate Fudge Cupcake,160.0,Cupcake,https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=800&q=80,,25
+CAKE,CC003,Red Velvet Cupcake,180.0,Cupcake,https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?auto=format&fit=crop&w=800&q=80,,15
+CAKE,CC004,Lemon Meringue Cupcake,140.0,Cupcake,https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80,,30
+CAKE,CC005,Salted Caramel Cupcake,170.0,Cupcake,https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=800&q=80,,20
+CAKE,CC006,Blueberry Burst Cupcake,160.0,Cupcake,https://images.unsplash.com/photo-1599785209707-a456fc1337bb?auto=format&fit=crop&w=800&q=80,,18
+CAKE,CC007,Mint Chocolate Cupcake,150.0,Cupcake,https://images.unsplash.com/photo-1627844642677-9b2ffa1a7fb8?auto=format&fit=crop&w=800&q=80,,22
+CAKE,CC008,Peanut Butter Cupcake,175.0,Cupcake,https://images.unsplash.com/photo-1605807646983-377bc5a76493?auto=format&fit=crop&w=800&q=80,,12
+CAKE,CC009,Coconut Paradise Cupcake,145.0,Cupcake,https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?auto=format&fit=crop&w=800&q=80,,25
+CAKE,CC010,Coffee Mocha Cupcake,165.0,Cupcake,https://images.unsplash.com/photo-1571115177098-24defd956f48?auto=format&fit=crop&w=800&q=80,,16
